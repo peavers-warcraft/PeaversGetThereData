@@ -68,7 +68,7 @@ chunks[#chunks + 1] = [==[
 ]==]
 
 addonTable.SearchExtrasData = {
-	updated = "2026-12-14 05:00:41",
+	updated = "2026-12-21 05:00:35",
 	payloads = payloads,
 	chunks = chunks,
 }

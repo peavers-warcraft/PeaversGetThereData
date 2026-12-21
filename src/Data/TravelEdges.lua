@@ -16,7 +16,7 @@ local _, addonTable = ...
 -- TODO verify in-game: costs are best-effort estimates (portal ~15 s incl. loading
 -- screen, tram ~150 s, boats/zeppelins ~240 s incl. average wait).
 local data = {
-	updated = "2026-12-14 05:00:41",
+	updated = "2026-12-21 05:00:35",
 
 	edges = {
 		-- Stormwind Portal Room (Wizard's Sanctum)
